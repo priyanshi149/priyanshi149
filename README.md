@@ -24,7 +24,7 @@ I am an experienced Software Development Engineer in Test (SDET) with 5 years of
   - AI-driven testing and CI/CD optimization
 
 - 💬 Ask me about
-  - Selenium, Appium, and TestNG
+  - Selenium and TestNG
   - Java, JavaScript, and Python
   - API Testing, Postman, and REST Assured
   - Mobile Testing and Database Testing
@@ -43,7 +43,6 @@ I am an experienced Software Development Engineer in Test (SDET) with 5 years of
 
 <a href="https://www.java.com/" target="_blank"><img alt="Java" src="https://img.shields.io/badge/Java-100000?style=for-the-badge&logo=openjdk&logoColor=FFFFFF&color=ED8B00"/></a>
 <a href="https://www.selenium.dev/" target="_blank"><img alt="Selenium" src="https://img.shields.io/badge/Selenium-100000?style=for-the-badge&logo=selenium&logoColor=FFFFFF&color=43B02A"/></a>
-<a href="https://appium.io/" target="_blank"><img alt="Appium" src="https://img.shields.io/badge/Appium-100000?style=for-the-badge&logo=appium&logoColor=FFFFFF&color=663399"/></a>
 <a href="https://www.postman.com/" target="_blank"><img alt="Postman" src="https://img.shields.io/badge/Postman-100000?style=for-the-badge&logo=postman&logoColor=FFFFFF&color=FF6C37"/></a>
 <a href="https://rest-assured.io/" target="_blank"><img alt="REST Assured" src="https://img.shields.io/badge/REST--Assured-100000?style=for-the-badge&logo=java&logoColor=FFFFFF&color=5A9E46"/></a>
 <a href="https://www.jenkins.io/" target="_blank"><img alt="Jenkins" src="https://img.shields.io/badge/Jenkins-100000?style=for-the-badge&logo=jenkins&logoColor=FFFFFF&color=D24939"/></a>
