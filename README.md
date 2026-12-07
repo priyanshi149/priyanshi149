@@ -51,12 +51,12 @@ I am an experienced Software Development Engineer in Test (SDET) with 5 years of
 
 ### Certifications 📜
 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
+- [Power BI Data Analyst Associate](https://learn.microsoft.com/en-us/users/tripathirajeevcognizant-3112/credentials/d5d2f3892b749d0b?ref=https%3A%2F%2Fwww.linkedin.com%2F) @Microsoft
+- [Azure Data Fundamentals](https://learn.microsoft.com/en-us/users/tripathirajeevcognizant-3112/credentials/145057fbdbd3904a?ref=https%3A%2F%2Fwww.linkedin.com%2F) @Microsoft
+- [Azure Fundamentals](https://www.credly.com/badges/9ad9862e-55de-4f1a-a7e2-8de98e414731) @Microsoft
+- [Google Data Analytics](https://coursera.org/share/cef6271e393eea2238670086d8c03237) @ Coursera
+- [Business Analytics for Decision Making](https://coursera.org/share/1d2bfc1a47daa8054a34c5189b9e06be) @ Coursera
+- [Python for Everybody](https://coursera.org/share/52ebb4853dea03cfbc760dc7d9a581df) @ Coursera
+- [Introduction to Statistics](https://coursera.org/share/6982c3d93ca203bc95e88582a2129a3a) @ Coursera
 
 ![snake gif](https://github.com/priyanshi149/priyanshi149/blob/output/github-snake-dark.svg)
