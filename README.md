@@ -34,9 +34,6 @@ I am an experienced Software Development Engineer in Test (SDET) with 5 years of
   - LinkedIn: [linkedin.com/in/priyanshi019](https://www.linkedin.com/in/priyanshi019/)
   - GitHub: [github.com/priyanshi149](https://github.com/priyanshi149)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshi149&layout=compact&theme=dark)
-![Priyanshi's GitHub Stats](https://github-readme-stats.vercel.app/api?username=priyanshi149&show_icons=true&theme=dark&hide=contribs)
-
 <!--- **Curriculum Vitae**: [cv.pdf](YOUR_CV_URL) -->
 
 #### Skills 🛠️:
