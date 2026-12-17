@@ -5,7 +5,7 @@
 
 ### 🚀 About Me
 
-I am an experienced Software Development Engineer in Test (SDET) with 5 years of experience in software testing, automation, and quality engineering. My expertise lies in developing automation frameworks, API testing, and ensuring application reliability across web, mobile, and backend systems.
+I am an experienced Software Engineer in AI with 5 years of experience in automation, quality engineering, and software testing,. My expertise lies in developing automation frameworks, API testing, and ensuring application reliability across web, mobile, and backend systems.
 
 - 🔭 I'm currently working on
   - Quality engineering for Airtel Africa's Sales Navigator application
@@ -48,7 +48,7 @@ I am an experienced Software Development Engineer in Test (SDET) with 5 years of
 
 ### Certifications 📜
 
-- [Power BI Data Analyst Associate](https://learn.microsoft.com/en-us/users/tripathirajeevcognizant-3112/credentials/d5d2f3892b749d0b?ref=https%3A%2F%2Fwww.linkedin.com%2F) @Microsoft
+- Certificate 1
 - [Azure Data Fundamentals](https://learn.microsoft.com/en-us/users/tripathirajeevcognizant-3112/credentials/145057fbdbd3904a?ref=https%3A%2F%2Fwww.linkedin.com%2F) @Microsoft
 - [Azure Fundamentals](https://www.credly.com/badges/9ad9862e-55de-4f1a-a7e2-8de98e414731) @Microsoft
 - [Google Data Analytics](https://coursera.org/share/cef6271e393eea2238670086d8c03237) @ Coursera
