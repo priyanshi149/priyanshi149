@@ -1,13 +1,12 @@
 ![](https://komarev.com/ghpvc/?username=priyanshi149&color=36b812)
 ---
+### **Hi there, I'm Priyanshi Goyal 👋 and I ❤️ AI & Automation Engineering!**
 
-Hi there, I'm Priyanshi Goyal 👋 and I ❤️ AI & Automation Engineering!
-
-🚀 About Me
+🚀 #### **About Me**
 
 I am an experienced Software Engineer with 5 years of experience in automation, quality engineering, and software testing. My expertise lies in developing automation frameworks, API testing, and ensuring application reliability across web, mobile, and backend systems. I am expanding my expertise into Artificial Intelligence and Machine Learning, focusing on intelligent automation and AI-driven solutions.
 
-🔭 I’m currently working on
+🔭 I'm currently working on
 
 AI automation engineering for Airtel Africa's Sales Navigator application
 
@@ -15,7 +14,7 @@ Exploring Machine Learning applications for intelligent automation and data-driv
 
 Designing automated evaluation frameworks using golden datasets, automated graders, and regression test suites to assess AI system performance, accuracy, and consistency
 
-🌱 I’m currently learning
+🌱 I'm currently learning
 
 Generative AI applications leveraging Large Language Models (LLMs)
 
@@ -23,7 +22,7 @@ Prompt engineering and Retrieval-Augmented Generation (RAG)
 
 AI agents and multi-agent systems for intelligent workflow automation
 
-👯 I’m looking to collaborate on
+👯 I'm looking to collaborate on
 
 AI automation and Machine Learning projects
 
@@ -31,7 +30,7 @@ Open-source test automation frameworks
 
 API and mobile automation projects
 
-🤔 I’m looking for help with
+🤔 I'm looking for help with
 
 Building scalable AI-powered automation frameworks
 
