@@ -2,7 +2,7 @@
 ---
 ### **Hi there, I'm Priyanshi Goyal 👋 and I ❤️ AI & Automation Engineering!**
 
-🚀 #### **About Me**
+🚀 ### **About Me**
 
 I am an experienced Software Engineer with 5 years of experience in automation, quality engineering, and software testing. My expertise lies in developing automation frameworks, API testing, and ensuring application reliability across web, mobile, and backend systems. I am expanding my expertise into Artificial Intelligence and Machine Learning, focusing on intelligent automation and AI-driven solutions.
 
