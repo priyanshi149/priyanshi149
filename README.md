@@ -26,9 +26,9 @@ I am an experienced Software Engineer with 5 years of experience in automation, 
   - API and mobile automation projects
 
 - 🤔 I'm looking for help with
-
-  - Building scalable AI-powered automation frameworks
-  - Optimizing AI-driven testing and CI/CD workflows
+- Building better AI-powered automation solutions.
+- Learning how to use AI in real-world projects.
+- Understanding how to build and improve AI applications.
 
 - 💬 Ask me about
 
