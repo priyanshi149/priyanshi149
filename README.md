@@ -8,27 +8,27 @@ I am an experienced Software Engineer with 5 years of experience in automation, 
 
 - 🔭 I'm currently working on
 
-     - AI automation engineering for Airtel Africa's Sales Navigator application
-     - Exploring Machine Learning applications for intelligent automation and data-driven solutions
-     - Designing automated evaluation frameworks using golden datasets, automated graders, and regression test suites to assess AI system
-       performance, accuracy, and consistency
+  - AI automation engineering for Airtel Africa's Sales Navigator application
+  - Trying out AI tools to improve the way I work and solve problems.
+  - Building smarter automation solutions to make everyday tasks easier.
 
 - 🌱 I'm currently learning
 
-  - Generative AI applications leveraging Large Language Models (LLMs)
+  - Generative AI and Large Language Models (LLMs).
   - Prompt engineering and Retrieval-Augmented Generation (RAG)
+  - Machine Learning and its real-world applications.
   - AI agents and multi-agent systems for intelligent workflow automation
 
 - 👯 I'm looking to collaborate on
 
-  - AI automation and Machine Learning projects
-  - Open-source test automation frameworks
-  - API and mobile automation projects
+  - Interesting AI and Machine Learning projects.
+  - Automation projects that solve real-world problems.
+  - Open-source projects related to testing, APIs, and AI.
 
 - 🤔 I'm looking for help with
-- Building better AI-powered automation solutions.
-- Learning how to use AI in real-world projects.
-- Understanding how to build and improve AI applications.
+  - Building better AI-powered automation solutions.
+  - Learning how to use AI in real-world projects.
+  - Understanding how to build and improve AI applications.
 
 - 💬 Ask me about
 
@@ -59,7 +59,7 @@ I am an experienced Software Engineer with 5 years of experience in automation, 
 
 ### Certifications 📜
 
-- Certificate 1
+-  [AI Fundamentals: Language and Vision in AI](https://www.credly.com/badges/129c53dc-047e-46d5-ab09-d79fed8a51f6/public_url)
 - Certificate 2
 - Certificate 3
 
