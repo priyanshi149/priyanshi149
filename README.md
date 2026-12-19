@@ -60,7 +60,6 @@ I am an experienced Software Engineer with 5 years of experience in automation, 
 ### Certifications 📜
 
 -  [AI Fundamentals: Language and Vision in AI](https://www.credly.com/badges/129c53dc-047e-46d5-ab09-d79fed8a51f6/public_url)
-- Certificate 2
-- Certificate 3
+-  [Machine Learning Methods and Tools](https://www.credly.com/badges/17d1396a-569f-4226-9a67-7205d195c8c9)
 
 ![snake gif](https://github.com/priyanshi149/priyanshi149/blob/output/github-snake-dark.svg)
