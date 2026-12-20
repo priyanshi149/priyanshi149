@@ -10,7 +10,7 @@ I am an experienced Software Engineer with 5 years of experience in automation, 
 
   - AI automation engineering for Airtel Africa's Sales Navigator application
   - Trying out AI tools to improve the way I work and solve problems.
-  - Building smarter automation solutions to make everyday tasks easier.
+  - Developing automation solutions to simplify repetitive tasks and improve efficiency
 
 - 🌱 I'm currently learning
 
